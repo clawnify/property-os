@@ -10,6 +10,8 @@ An open-source bundle provided by [Clawnify.com](https://clawnify.com).
 
 [![Deploy to Clawnify](https://app.clawnify.com/deploy-button.svg)](https://app.clawnify.com/deploy?repo=clawnify/property-os)
 
+Part of the [Clawnify v1 library](https://www.clawnify.com/v1/property-os?utm_source=github&utm_medium=readme&utm_campaign=property-os): working internal apps you add to your workspace and adapt to your business.
+
 ## Why property teams use it
 
 A property business is one object seen from many sides: the unit. Before it
