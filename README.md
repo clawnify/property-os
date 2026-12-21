@@ -117,6 +117,19 @@ Not wired yet, and on the list: a deal-to-unit link from the CRM into
 Property (the hand-over today is the agent proposing and a person entering
 it), a resident portal, and a bookings member for the hospitality side.
 
+<!-- clawnify:access:start -->
+## Sign-in and access
+
+On [Clawnify](https://clawnify.com), sign-in, access and roles are run by the platform, not written into these apps: they are the code where one mistake exposes your data.
+
+- **One sign-in for every app.** Your team signs in to Clawnify once. These apps have no login page, password reset or user table of their own.
+- **Private by default.** Only your workspace's members and agents can open them. Every other request is refused before it reaches the app's code. Owners can require two-factor sign-in.
+- **People and roles.** Each request carries the verified person (`user(c)` from `@clawnify/app`), and `members(env)` (0.4.20 and later) lists the workspace with names, photos and roles. `hasRole(c, "admin")` keeps an action to admins on Team plans and above.
+- **Public only where declared.** Each app's own `clawnify.json` lists the paths it opens to anyone under `api.public_routes`. Everything else stays private.
+
+Running these apps outside Clawnify? There is no sign-in in the code, so put your own in front of it. [How access works](https://docs.clawnify.com/concepts/apps/#who-can-open-your-app)
+<!-- clawnify:access:end -->
+
 ## License
 
 MIT, as each member.
